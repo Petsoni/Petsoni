@@ -1,45 +1,36 @@
-# 👓 Petar Marković
-Developer based in Serbia
+# Petar Marković
 
-## Independent Developer
+**Design Engineer based in Serbia.**
 
-Building complete solutions from concept to deployment. Every line of code serves a purpose.
+I design and build digital products, bridging the gap between how things look, feel, and work.
 
-## What I Do
+From early concepts to production-ready interfaces, with attention to the details that make a product feel right.
 
-- **Full-stack development** - Frontend to backend to infrastructure
-- **System architecture** - Design scalable, maintainable systems
-- **Problem-solving** - Real problems, custom solutions, no templates
+## Areas of focus
 
-## Approach
+- Product design & visual interfaces
+- Frontend engineering & architecture
+- Design systems & component libraries
+- Motion & interaction design
 
-Ground-up development. Strategic design. Purpose-driven code. <br/>
+## Philosophy
 
-Each project is built to solve a specific problem efficiently. <br/
-**No frameworks for the sake of frameworks. No libraries for simple problems. No shortcuts that create technical debt.**<br/>
+**Simplicity is intentional, not accidental.**
 
-## Languages and Tools
-<img align="left" alt="Angular" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-plain.svg" />
-<img align="left" alt="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img align="left" alt="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
-<img align="left" alt="React" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original.svg" />
-<img align="left" alt="TypeScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
-<img align="left" alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rxjs/rxjs-original.svg" />
-<img align="left" alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/zustand/zustand-original.svg" />
-<img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-<img align="left" alt="Spring" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />
-<img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />
-<img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img align="left" alt="Linux" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-<img align="left" alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-<br />
+I believe good design and good engineering are inseparable. Every element should have a reason to exist, every interaction should feel natural, and every implementation should respect the original design intent.
+
+## Tools of choice
+
+<p>
+  <img alt="Figma" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" />
+  <img alt="React" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+  <img alt="TypeScript" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" />
+  <img alt="Next.js" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
+  <img alt="Angular" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-plain.svg" />
+  <img alt="CSS" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
+  <img alt="Git" width="28" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+</p>
 
 ---
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/_petsoni_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/petar-markovic-a38596165/) ![X](https://img.shields.io/twitter/follow/petsonii)
-
----
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Petsoni&theme=github_dark_dimmed&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-
+[X / Twitter](https://x.com/petsonii) · [LinkedIn](https://www.linkedin.com/in/petar-markovic-a38596165/) · [Instagram](https://www.instagram.com/_petsoni_)
